@@ -3,6 +3,7 @@
 
 | Date | Problem | Difficulty | Status |
 |------|---------|------------|--------|
+| 2026-12-07 | [Unique Binary Search Trees](https://github.com/garinich/leetcode/blob/main/solutions/2026-12-07/unique-binary-search-trees.js) | 🟡 Medium | ✅ |
 | 2026-12-04 | [Remove Duplicates from Sorted List II](https://github.com/garinich/leetcode/blob/main/solutions/2026-12-04/remove-duplicates-from-sorted-list-ii.js) | 🟡 Medium | ✅ |
 | 2026-12-02 | [Word Break](https://github.com/garinich/leetcode/blob/main/solutions/2026-12-02/word-break.js) | 🟡 Medium | ✅ |
 | 2026-11-30 | [Sum Root to Leaf Numbers](https://github.com/garinich/leetcode/blob/main/solutions/2026-11-30/sum-root-to-leaf-numbers.js) | 🟡 Medium | ✅ |
