@@ -3,6 +3,7 @@
 
 | Date | Problem | Difficulty | Status |
 |------|---------|------------|--------|
+| 2026-12-16 | [Combinations](https://github.com/garinich/leetcode/blob/main/solutions/2026-12-16/combinations.js) | 🟡 Medium | ✅ |
 | 2026-12-12 | [Decode Ways](https://github.com/garinich/leetcode/blob/main/solutions/2026-12-12/decode-ways.js) | 🟡 Medium | ✅ |
 | 2026-12-10 | [Binary Tree Level Order Traversal](https://github.com/garinich/leetcode/blob/main/solutions/2026-12-10/binary-tree-level-order-traversal.js) | 🟡 Medium | ✅ |
 | 2026-12-09 | [Remove Nth Node From End of List](https://github.com/garinich/leetcode/blob/main/solutions/2026-12-09/remove-nth-node-from-end-of-list.js) | 🟡 Medium | ✅ |
