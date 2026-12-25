@@ -3,6 +3,7 @@
 
 | Date | Problem | Difficulty | Status |
 |------|---------|------------|--------|
+| 2026-12-25 | [Spiral Matrix II](https://github.com/garinich/leetcode/blob/main/solutions/2026-12-25/spiral-matrix-ii.js) | 🟡 Medium | ✅ |
 | 2026-12-22 | [Multiply Strings](https://github.com/garinich/leetcode/blob/main/solutions/2026-12-22/multiply-strings.js) | 🟡 Medium | ✅ |
 | 2026-12-21 | [Spiral Matrix](https://github.com/garinich/leetcode/blob/main/solutions/2026-12-21/spiral-matrix.js) | 🟡 Medium | ✅ |
 | 2026-12-16 | [Combinations](https://github.com/garinich/leetcode/blob/main/solutions/2026-12-16/combinations.js) | 🟡 Medium | ✅ |
