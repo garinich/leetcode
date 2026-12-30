@@ -3,6 +3,7 @@
 
 | Date | Problem | Difficulty | Status |
 |------|---------|------------|--------|
+| 2026-12-30 | [Letter Combinations of a Phone Number](https://github.com/garinich/leetcode/blob/main/solutions/2026-12-30/letter-combinations-of-a-phone-number.js) | 🟡 Medium | ✅ |
 | 2026-12-28 | [Search a 2D Matrix](https://github.com/garinich/leetcode/blob/main/solutions/2026-12-28/search-a-2d-matrix.js) | 🟡 Medium | ✅ |
 | 2026-12-25 | [Spiral Matrix II](https://github.com/garinich/leetcode/blob/main/solutions/2026-12-25/spiral-matrix-ii.js) | 🟡 Medium | ✅ |
 | 2026-12-22 | [Multiply Strings](https://github.com/garinich/leetcode/blob/main/solutions/2026-12-22/multiply-strings.js) | 🟡 Medium | ✅ |
